@@ -12,6 +12,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v2.0.0 | [`v2.0.0`](https://github.com/chainguard-actions/aws-actions-aws-cloudformation-github-deploy/tree/v2.0.0) | [`c6cd26b`](https://github.com/aws-actions/aws-cloudformation-github-deploy/commit/c6cd26bb03f19ebe84c84e9cdbedfb307bf44fb4) | — |
 | v2.1.0 | [`v2.1.0`](https://github.com/chainguard-actions/aws-actions-aws-cloudformation-github-deploy/tree/v2.1.0) | [`64bde66`](https://github.com/aws-actions/aws-cloudformation-github-deploy/commit/64bde66a4001208fc0917038be8846d99c9d0585) | [`HARDENING.md`](https://github.com/chainguard-actions/aws-actions-aws-cloudformation-github-deploy/blob/v2.1.0/HARDENING.md) |
 | v2.2.0 | [`v2.2.0`](https://github.com/chainguard-actions/aws-actions-aws-cloudformation-github-deploy/tree/v2.2.0) | [`81e3b03`](https://github.com/aws-actions/aws-cloudformation-github-deploy/commit/81e3b03d2266bcb76c4bcc37a7d71d9cb67838bb) | [`HARDENING.md`](https://github.com/chainguard-actions/aws-actions-aws-cloudformation-github-deploy/blob/v2.2.0/HARDENING.md) |
+| v2.3.0 | [`v2.3.0`](https://github.com/chainguard-actions/aws-actions-aws-cloudformation-github-deploy/tree/v2.3.0) | [`a823148`](https://github.com/aws-actions/aws-cloudformation-github-deploy/commit/a823148f037b17e29963401f91e0fe7291324c87) | [`HARDENING.md`](https://github.com/chainguard-actions/aws-actions-aws-cloudformation-github-deploy/blob/v2.3.0/HARDENING.md) |
 
 ## Privacy
 
