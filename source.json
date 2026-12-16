@@ -1,6 +1,16 @@
 {
   "owner": "aws-actions",
   "repo": "aws-cloudformation-github-deploy",
-  "version": "",
-  "url": "https://github.com/aws-actions/aws-cloudformation-github-deploy"
+  "version": "v2.5.0",
+  "commit_sha": "1d685da2b68ca2573123a1dbdf23755b7d6fc9a4",
+  "url": "https://github.com/aws-actions/aws-cloudformation-github-deploy",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/aws-actions/aws-cloudformation-github-deploy/v2.5.0/sha256-3902427b8d916e5a885d8d2e985fed6e737c7f89a6d100bc7660190dac70e24f.tar.gz",
+    "sha256": "3902427b8d916e5a885d8d2e985fed6e737c7f89a6d100bc7660190dac70e24f",
+    "size_bytes": 861871
+  }
 }
